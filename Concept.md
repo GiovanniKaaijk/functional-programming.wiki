@@ -6,6 +6,10 @@ A user can see where the objects come from in a certain year. Via the timeline t
 
 The data that I will be using is the location latitude and longitude of the objects.
 
+## External dataset:
+
+I will be using an external dataset with the colonial history of the world. When a specific area of years is selected, the countries that were a colony get a background from that colonialist's flag.
+
 ## Sketch
 
 ### Non-clicked
