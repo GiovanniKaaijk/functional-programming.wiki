@@ -2,6 +2,10 @@
 
 A user can see where the objects come from in a certain year. Via the timeline the user can select a specific area of which years he / she wants to display. The user can explore the map by zooming in on specific arias.
 
+## Data
+
+The data that I will be using is the location latitude and longitude of the objects.
+
 ## Sketch
 
 ### Non-clicked
