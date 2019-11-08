@@ -4,7 +4,10 @@ A user can see where the objects come from in a certain year. Via the timeline t
 
 ## Data
 
-The data that I will be using is the location latitude and longitude of the objects.
+I will be using the following data:
+- The location where objects have been found (latitude, longitude)
+- An external dataset containing the dates all the objects have been found
+- An external dataset containing the colony history of the world
 
 ## External dataset:
 
