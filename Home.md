@@ -1,1 +1,1 @@
-Welcome to the functional-programming wiki!
+Welcome to the functional-programming wiki! This wiki brings you trough my D3 visualization, the process of creating this and what functional programming is.
